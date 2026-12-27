@@ -22,6 +22,7 @@ im not repeating this
 Il2cpp Dumper
 # Application Requirements
 .NET 8
+.NET 10
 Windows 10-11
 # OSTR
 Shader Ripper For This Assetripper extension
