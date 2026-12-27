@@ -23,3 +23,5 @@ Il2cpp Dumper
 # Application Requirements
 .NET 8
 Windows 10-11
+# OSTR
+Shader Ripper For This Assetripper extension
